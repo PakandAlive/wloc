@@ -1,0 +1,16 @@
+{
+  "name": "wloc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "deploy:dry-run": "wrangler deploy --dry-run --outdir .wrangler-dist"
+  },
+  "dependencies": {
+    "hono": "^4.12.30"
+  },
+  "devDependencies": {
+    "wrangler": "^4.110.0"
+  }
+}
