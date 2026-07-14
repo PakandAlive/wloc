@@ -1,6 +1,8 @@
 {
   "name": "wloc-spoofer",
   "main": "src/index.js",
+  "workers_dev": true,
+  "preview_urls": false,
   "compatibility_date": "2024-01-01",
   "compatibility_flags": ["nodejs_compat"]
 }
